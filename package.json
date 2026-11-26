@@ -1,0 +1,18 @@
+{
+  "name": "stratum-cache",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local pipeline artifact cache with branch-scoped trust, atomic publishes, and hit tracing.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings bin/stratum.js serve",
+    "seed": "node --no-warnings scripts/seed.js",
+    "demo": "node --no-warnings scripts/demo.js",
+    "test": "node --no-warnings --test test/*.test.js",
+    "cli": "node --no-warnings bin/stratum.js"
+  },
+  "dependencies": {}
+}

@@ -32,3 +32,9 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# stratum local data
+.stratum/
+.demo-stratum/
+.smoke/
+.seed-stratum/
